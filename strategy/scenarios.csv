@@ -1,0 +1,4 @@
+scenario,annual_ev_growth_assumption,years_from_FY2024,market_share_assumption,interpretation
+Downside,0.10,6,0.01,Illustrative conservative case
+Base,0.20,6,0.02,Illustrative central case
+Upside,0.30,6,0.03,Illustrative high-growth case
