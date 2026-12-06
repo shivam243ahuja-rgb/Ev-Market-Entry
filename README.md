@@ -3,29 +3,37 @@
 ## Business objective
 Evaluate the Indian electric vehicle market for a hypothetical international manufacturer and identify priority markets for expansion.
 
-## Analytical scope
-- Market sizing and EV penetration across states and vehicle categories
-- Competitive landscape and manufacturer growth
-- Historical CAGR and conditional FY2030 sales projections
-- Regulatory incentives, charging infrastructure and location feasibility
-- Scenario analysis and geographic prioritisation
+## Market overview
+Historical sales data covers FY2022–FY2024 (April 2021–March 2024), for two-wheelers and four-wheelers.
+
+| Metric | FY2022 | FY2023 | FY2024 |
+|---|---:|---:|---:|
+| EV sales | 271,150 | 775,368 | 1,019,593 |
+| Total vehicle sales | 16,421,824 | 19,621,179 | 21,177,249 |
+| EV penetration | 1.65% | 3.95% | 4.81% |
+
+Total EV sales across the three fiscal years: 2,066,111 units. FY2024 four-wheeler EV sales: 86,901 units.
+
+## Strategic direction
+Screen Maharashtra, Karnataka, Kerala, Delhi and Gujarat for four-wheeler launch opportunities based on FY2024 EV volumes. Validate dealer economics, charging coverage, current policies and manufacturing costs before investment decisions.
 
 ## Repository contents
-| File | Purpose |
-|---|---|
-| [SQL analysis](analysis/ev_analysis.sql) | Data validation, market penetration, competitive share and growth |
-| [DAX measures](analysis/dax_measures.md) | Power BI calculations and forecasting |
-| [Market sizing](strategy/market_sizing.md) | Addressable market and revenue estimation methodology |
-| [Scenario model](strategy/scenarios.csv) | Illustrative growth assumptions |
-| [State prioritisation](strategy/state_prioritisation.csv) | Weighted market attractiveness model |
-| [Strategic framework](strategy/recommendations.md) | Expansion decision criteria |
-| [Data dictionary](data/README.md) | Input schema and provenance |
-| [Dashboard specification](dashboard/README.md) | Dashboard design and measures |
+- [State sales dataset](data/electric_vehicle_sales_by_state.csv)
+- [Manufacturer sales dataset](data/electric_vehicle_sales_by_makers.csv)
+- [Date dimension](data/dim_date.csv)
+- [Data dictionary and provenance](data/README.md)
+- [Annual market sizing results](analysis/market_size_by_year.csv)
+- [Forecast and scenarios](analysis/forecast_scenarios.csv)
+- [SQL queries](analysis/ev_analysis.sql)
+- [DAX measures](analysis/dax_measures.md)
+- [Market sizing methodology](strategy/market_sizing.md)
+- [Market findings and recommendations](strategy/market_findings.md)
+- [Scenario assumptions](strategy/scenarios.csv)
+- [State prioritisation model](strategy/state_prioritisation.csv)
+- [Expansion decision framework](strategy/recommendations.md)
+- [Dashboard specification](dashboard/README.md)
 
-## Tools
-SQL, Power BI, DAX, Excel and Power Query.
+## Tools and methodology
+SQL, DAX, Power BI, Excel and Power Query. Annual market totals and scenario tables were calculated directly from the state CSV. SQL and DAX templates require validation in their respective environments. Scenario rates are illustrative, not market predictions; constant historical CAGR extrapolation is an unconstrained sensitivity test. Data covers only the supplied categories and historical reporting scope. Dashboard and screenshots are separate deliverables.
 
-## Methodological notes
-SQL and DAX are analytical templates requiring validation against the imported dataset. Scenario assumptions are illustrative; forecasts are not observed outcomes. Dashboard files and final numerical findings are not included in this repository yet.
-
-Data basis: publicly accessible EV market research challenge data from Codebasics; original dataset attribution and usage terms should accompany any dataset uploaded here.
+Dataset: Codebasics Resume Project Challenge 12, Vahan-derived historical sales records.
